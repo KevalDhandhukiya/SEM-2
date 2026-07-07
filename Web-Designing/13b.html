@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab-13 part-B</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family:cursive ;
+        }
+        body{
+            height: 100vh;
+            background-color: #454343;
+        }
+        .main{
+            height: 100%;
+            width: 100%;
+        }
+        .navbar{
+            height: 10%;
+            background-color: rgb(171, 75, 75);
+            padding: 5px;
+            display: flex;
+            gap: 5px;
+            gap: 5px;
+        }
+        .navbar .logo{
+            width: 5%;
+            height: 100%;
+        }
+        .navbar .logo img{
+            width: 100%;
+            height: 100%;
+        }
+        .navbar .logotext{
+            height: 100%;
+            width: 20%;
+            text-align: left;
+            font-size: 2em;
+        }
+        .navbar .navmanu{
+            height: 100%;
+            width: 75%;
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            gap: 15px;
+        }
+        .navbar .navmanu .download:hover{
+            background-color: rgb(98, 69, 69);
+        }
+        .navbar .navmanu .download:active{
+            background-color: rgb(190, 119, 119);
+        }
+        .navbar .navmanu img{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        .navbar .navmanu img:hover{
+            background-color: rgb(98, 69, 69);
+        }
+        .navbar .navmanu img:active{
+            background-color: rgb(190, 119, 119);
+        }
+        .container{
+            height: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .allevent{
+            width: 90%;
+            height: 20%;
+            text-align: right;
+            padding: 20px;
+            margin-left: 5%;
+            margin-top: 1%;
+            font-size: 3em;
+            font-family:cursive;
+            color:black ;
+            text-shadow: 2px 2px rgb(171, 75, 75);
+            background-image: url(./longimg.jpg);
+            background-size: cover;
+        }
+        .partyinfo{
+            width: 20%;
+            height: 90%;
+            
+        }
+        .container img{
+            width: 100%;
+            height: 100%;
+        }
+        .card{
+            height: 100%;
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        .card img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        .cardbody{
+            width: 100%;
+            height: 100%;
+            top: 0%;
+            right: -100%;
+            position: absolute;
+            background:#fbfbfc62;
+            backdrop-filter: blur(3px);
+            padding: 10px;
+            transition: 1.5s;
+        }
+        .card:hover .cardbody{
+            right: 0;
+        }
+        .cardbody h1{
+            text-transform: uppercase;
+        }
+        button{
+            border-radius: 10px;
+            border: none;
+            background-color: black;
+            color: white;
+        }
+        button:hover{
+            background-color: rgb(43, 43, 43);
+            color: aliceblue;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main">
+
+        <nav class="navbar">
+            <div class="logo"><img src="./guitar-solid.svg" alt=""></div>
+            <div class="logotext">SoundAMP</div>
+            <div class="navmanu">
+                <button class="download"> download now</button>
+
+                <div class="icons" id="ig"><img src="./ig.svg" alt=""></div>
+                <div class="icons" id="fb"><img src="./fb.svg" alt=""></div>
+                <div class="icons" id="yt"><img src="./yt.svg" alt=""></div>
+                <div class="icons" id="pi"><img src="./pn.svg" alt=""></div>
+                <div class="icons" id="tw"><img src="./tw.svg" alt=""></div>
+                <div class="icons" id="go"><img src="./go.png" alt=""></div>
+                <div class="icons" id="ln"><img src="./in.svg" alt=""></div>
+        
+            </div>
+        </nav>
+
+        <div class="allevent">All Event</div>
+
+        <div class="container">
+                
+            <div class="partyinfo">
+                    <div class="card">
+                        <img src="./pexels-thibault-trillet-167636.jpg">
+                        <div class="cardbody">
+                            <h1>live music</h1>
+                            <h6>29/7/2022<br>#live#rock#alternatlive</h6>
+                            <p>special event for our music lover fans!<br>live music show</p>
+                            <button>see more...</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partyinfo">
+                    <div class="card">
+                        <img src="./pexels-isabella-mendes-332688.jpg">
+                        <div class="cardbody">
+                            <h1>dj-master class</h1>
+                            <h6>10/8/2022<br>#dj#master-class</h6>
+                            <p>Dj Woodsmell will teach you new tricks: please sign up.</p>
+                            <button>see more...</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partyinfo">
+                    <div class="card">
+                        <img src="./pexels-rovenimagescom-949592.jpg">
+                        <div class="cardbody"><h1>best night party/h1>
+                            <h6>24/8/2022<br>#party#club</h6>
+                            <p>our traditional event: best hits all night long.</p>
+                            <button>see more...</button></div>
+                    </div>
+                </div>
+
+                <div class="partyinfo">
+                    <div class="card">
+                        <img src="./pexels-wendy-wei-1190297.jpg">
+                        <div class="cardbody"><h1>night laser show</h1>
+                            <h6>27/7/2022<br>#hip-hop#dance</h6>
+                            <p>We are happy to announce this laser show.</p>
+                            <button>see more...</button></div>
+                    </div>
+                </div>
+
+            </div>
+        
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab-14 part-B</title>
+    <style>
+        *{ 
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+        }
+        .main{ 
+            height: 80%;
+            width: 50%;
+            background-image:url(./bg.png);
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            z-index: 0;
+        }
+        .upperbox{
+            height: 100%;
+            width: 100%;
+            backdrop-filter: blur(5px);
+            padding: 30px;
+            z-index: 1;
+        }
+        .child{
+            height: 100%;
+            width: 100%; 
+            background-color: aliceblue;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+
+        <div class="upperbox">
+            <div class="child">
+                <img src="./Lab-14/Screenshot 2024-03-11 101254.png" alt="">
+            </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>

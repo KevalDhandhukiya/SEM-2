@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab-12</title>
+    <style>
+        a:visited{
+            color: red;
+            background-color: blue;
+        }
+        a:active{
+            color: blue;
+            background-color: yellow;
+        }
+        p:first-child{
+            color: purple;
+            background-color: cadetblue;
+            font-size: 25px;
+        }
+        p::first-letter{
+            size: 50px;
+        }
+        p:nth-child(2){
+            color: dimgrey;
+            background-color: aqua;
+        }
+        p:hover{
+            background-color: chocolate;
+        }
+        p::selection{
+            color: crimson;
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing</p>
+    <p>molestiae voluptatem unde est tenetur? Suscipit culpa consequatur quam fugiat</p>
+    <a href="https://darshan.ac.in/">kd</a>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing</p>
+    </div>
+</body>
+</html>
